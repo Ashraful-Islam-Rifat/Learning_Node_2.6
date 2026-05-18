@@ -1,5 +1,5 @@
 {
-  "name": "learning_node_2.6",
+  "name": "learning_node",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -11,10 +11,11 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^25.7.0",
-    "typescript": "^6.0.3"
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
   },
   "dependencies": {
+    "dotenv": "^17.3.1",
     "tsx": "^4.21.0"
   }
 }
